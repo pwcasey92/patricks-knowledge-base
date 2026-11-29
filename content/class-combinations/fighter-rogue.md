@@ -22,6 +22,24 @@ If I used *Battle Master*, something like *Riposte* could be especially interest
 
 I see this as the character who wins with timing instead of raw power. [[class-combinations/bard-rogue|Bard/Rogue]] is worth comparing if you want more skills and conversation options, and [[class-combinations/sorcadin|Sorcardin]] goes much heavier on magic.
 
+## Seeing it on the table
+
+![[assets/miniatures.jpg|600]]
+
+*One of the things I like about Fighter/Rogue is how much positioning matters. Getting into the right spot can make a big difference when you're trying to land Sneak Attack.*
+
+*Photo: ["Miniatures by C Jones"](https://commons.wikimedia.org/wiki/File:Miniatures_by_C_Jones.jpg), by C Jones (RightCowLeftCoast).*
+
+## Example Fighter/Rogue Character Sheet
+
+Here's an actual character sheet (not fully filled), to show what a Fighter/Rogue multiclass may look like. Alexandera Whiterose is a level 8 character with five levels in Fighter and three in Rogue. She's also a Gunslinger, which makes her a little different from the usual sneaky Rogue with a dagger.
+
+#### Alexandera Whiterose - Fighter 5 / Rogue 3
+![[Alexandera Whiterose.pdf]]
+
+*Example character sheet (not fully filled) based on Alexandera Whiterose, a Human Fighter/Rogue with the Gunslinger and Thief subclasses. Character information adapted from the [original character sheet](https://anyflip.com/njlgr/jxij/basic).*
+
 
 
 ***Rules reference: [D&D 5e Basic Rules (2014)]((https://www.dndbeyond.com/sources/dnd/basic-rules-2014).***
+
