@@ -1,5 +1,6 @@
 ---
 title: Bard + Rogue
+date: 2026-11-22
 ---
 
 # Bard + Rogue: Good at Pretty Much Everything
@@ -23,4 +24,5 @@ The downside is that you're giving up faster access to stronger features in eith
 [[class-combinations/fighter-rogue|Fighter/Rogue]] is the more combat-heavy version of a sneaky character. [[class-combinations/sorlock|Sorlock]] also uses Charisma, but it spends more of its time on spells and damage.
 
 
-***Rules reference: [D&D 5e Basic Rules (2014)]((https://www.dndbeyond.com/sources/dnd/basic-rules-2014).***
+
+*Rules reference: [2014-era SRD 5.1](https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf), Fighter, Paladin, and Combat.*
