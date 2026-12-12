@@ -1,5 +1,5 @@
 ---
-title: "Dungeons & Dragons: Multiclassing"
+title: Dungeons & Dragons
 date: 2026-12-11
 ---
 #  The Archmage's Compendium of Forbidden Disciplines
